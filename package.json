@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Sonora — An Apple Music-inspired cross-platform desktop music player with multi-source online streaming, self-hosted media servers, and local lossless library support.",
   "private": true,
+  "author": "PoonKaiwah <jihuapan92@gmail.com>",
+  "homepage": "https://github.com/PoonKaiwah/Music-player",
+  "repository": "github:PoonKaiwah/Music-player",
   "type": "module",
   "main": "dist-electron/main.cjs",
   "scripts": {
