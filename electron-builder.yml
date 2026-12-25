@@ -1,0 +1,21 @@
+appId: com.sonora.musicplayer
+productName: Sonora
+copyright: Copyright © 2026 Sonora Music Player
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+mac:
+  category: public.app-category.music
+  target:
+    - dmg
+    - zip
+win:
+  target:
+    - nsis
+linux:
+  category: Audio
+  target:
+    - AppImage

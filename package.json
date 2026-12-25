@@ -1,0 +1,45 @@
+{
+  "name": "sonora-music-player",
+  "version": "1.0.0",
+  "description": "Sonora — An Apple Music-inspired cross-platform desktop music player with multi-source online streaming, self-hosted media servers, and local lossless library support.",
+  "private": true,
+  "type": "module",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "dev:web": "vite --host 0.0.0.0 --port 5173",
+    "build:electron": "esbuild electron/main.ts --bundle --platform=node --format=cjs --external:electron --outfile=dist-electron/main.cjs && esbuild electron/preload.ts --bundle --platform=node --format=cjs --external:electron --outfile=dist-electron/preload.cjs",
+    "dev:desktop": "concurrently -k \"pnpm run dev\" \"wait-on http://localhost:5173 && pnpm run build:electron && electron .\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && pnpm run build:electron",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:mac": "pnpm run build && electron-builder --mac",
+    "build:win": "pnpm run build && electron-builder --win",
+    "build:linux": "pnpm run build && electron-builder --linux"
+  },
+  "dependencies": {
+    "idb": "^8.0.2",
+    "lucide-react": "^0.475.0",
+    "music-metadata": "^10.6.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.6",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5",
+    "wait-on": "^8.0.2"
+  }
+}

@@ -1,0 +1,103 @@
+/* ==========================================================================
+   Sonora — Apple Music Light Native Design System Tokens
+   macOS Sonoma / Sequoia Light Translucent Aesthetic + Seamless Dark Mode
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces (Light Native Default) */
+  --bg-canvas: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-sidebar: rgba(246, 246, 248, 0.82);
+  --bg-topbar: rgba(255, 255, 255, 0.84);
+  --bg-capsule: rgba(242, 242, 247, 0.92);
+  --bg-surface: #f5f5f7;
+  --bg-surface-hover: #ebebef;
+  --bg-surface-active: #e2e2e8;
+  --bg-row-stripe: rgba(0, 0, 0, 0.02);
+  --bg-row-hover: rgba(0, 0, 0, 0.042);
+  --bg-popover: rgba(255, 255, 255, 0.94);
+
+  /* Signature Apple Music Red */
+  --accent: #fa243c;
+  --accent-hover: #e11930;
+  --accent-soft: rgba(250, 36, 60, 0.1);
+  --accent-soft-hover: rgba(250, 36, 60, 0.16);
+
+  /* Typography Hierarchy */
+  --text-primary: #1d1d1f;
+  --text-secondary: #6e6e73;
+  --text-tertiary: #8e8e93;
+  --text-on-accent: #ffffff;
+
+  /* Hairlines & Elevation */
+  --border-hairline: rgba(0, 0, 0, 0.075);
+  --border-subtle: rgba(0, 0, 0, 0.05);
+  --border-strong: rgba(0, 0, 0, 0.12);
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 14px 30px rgba(0, 0, 0, 0.12), 0 4px 10px rgba(0, 0, 0, 0.06);
+  --shadow-popover: 0 18px 48px rgba(0, 0, 0, 0.14), 0 2px 10px rgba(0, 0, 0, 0.06);
+  --shadow-capsule: inset 0 0 0 0.5px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.03);
+
+  /* Semantic Badges */
+  --badge-lossless-bg: rgba(0, 0, 0, 0.065);
+  --badge-lossless-fg: #3a3a3c;
+  --badge-live-bg: rgba(250, 36, 60, 0.12);
+  --badge-live-fg: #d70015;
+  --badge-online-bg: rgba(52, 199, 89, 0.14);
+  --badge-online-fg: #1b8a39;
+
+  /* Layout Dimensions */
+  --sidebar-width: 244px;
+  --topbar-height: 58px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei UI', 'Segoe UI', sans-serif;
+
+  /* Motion */
+  --ease-apple: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #1c1c1e;
+  --bg-elevated: #242426;
+  --bg-sidebar: rgba(30, 30, 33, 0.84);
+  --bg-topbar: rgba(28, 28, 30, 0.86);
+  --bg-capsule: rgba(48, 48, 52, 0.92);
+  --bg-surface: #2c2c2e;
+  --bg-surface-hover: #36363a;
+  --bg-surface-active: #424247;
+  --bg-row-stripe: rgba(255, 255, 255, 0.025);
+  --bg-row-hover: rgba(255, 255, 255, 0.06);
+  --bg-popover: rgba(38, 38, 41, 0.96);
+
+  --accent: #fa2d48;
+  --accent-hover: #ff445d;
+  --accent-soft: rgba(250, 45, 72, 0.18);
+  --accent-soft-hover: rgba(250, 45, 72, 0.26);
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1a6;
+  --text-tertiary: #7c7c82;
+
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.32);
+  --shadow-card-hover: 0 16px 36px rgba(0, 0, 0, 0.45);
+  --shadow-popover: 0 22px 54px rgba(0, 0, 0, 0.56);
+  --shadow-capsule: inset 0 0 0 0.5px rgba(255, 255, 255, 0.1);
+
+  --badge-lossless-bg: rgba(255, 255, 255, 0.1);
+  --badge-lossless-fg: #e5e5ea;
+  --badge-live-bg: rgba(250, 45, 72, 0.2);
+  --badge-live-fg: #ff697d;
+  --badge-online-bg: rgba(48, 209, 88, 0.2);
+  --badge-online-fg: #4cd964;
+}
